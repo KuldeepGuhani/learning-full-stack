@@ -25,5 +25,8 @@ spring:
       simple:
         prefetch: 1
 
+  profiles:
+    active: prod
+
 server:
   port: 9001
