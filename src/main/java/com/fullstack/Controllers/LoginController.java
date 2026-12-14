@@ -5,6 +5,7 @@ import com.fullstack.Services.LoginService;
 import com.fullstack.dtos.LoginRequestDto;
 import com.fullstack.dtos.LoginResponseDto;
 import jakarta.validation.Valid;
+import org.springframework.context.annotation.Profile;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -14,6 +15,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api")
+//@Profile("dev")
 public class LoginController {
 
     private LoginService loginService;
