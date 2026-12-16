@@ -1,6 +1,7 @@
 package com.fullstack.Learning_OOPS;
 
 public class Inheritance {
+
     static void main() {
 //        EngineringStudent engineringStudent=new EngineringStudent();
 //        engineringStudent.markAttendance();
@@ -27,17 +28,17 @@ class Teacher{
 
 }
 
-class MedicalTeacher extends Teacher{
+class MedicalTeacher extends Teacher {
     String college;
     int x;
 
-    MedicalTeacher(String name,int age,int x,String college){
-        super(name,age,x);
-        this.college=college;
-
+    MedicalTeacher(String name, int age, int x, String college) {
+        super(name, age, x);
+        this.college = college;
     }
-    void print(){
-            System.out.println(college+", "+name+", "+super.age+", "+super.x);
+
+    void print() {
+        System.out.println(college + ", " + name + ", " + super.age + ", " + super.x);
     }
 }
 
